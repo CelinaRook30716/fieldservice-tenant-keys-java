@@ -1,0 +1,19 @@
+# fieldservice-tenant-keys-java
+
+> A Java example for tenant-scoped Infrai keys and owning users in a field-service migration.
+
+## What this repository proves
+
+User outcome: Shows one scoped key owning both field-service access and its user credential.
+Use case: tenant credential migration
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: account.keys.create, account.keys.rotate, account.keys.revoke, auth.user.create
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/fieldservice/TenantPolicyTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
